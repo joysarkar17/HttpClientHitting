@@ -1,0 +1,15 @@
+target/
+logs/
+${catalina.base}/
+
+*.class
+*.war
+*.jar
+*.log
+*.log.gz
+
+.settings/
+.classpath
+.project
+
+.vscode/
